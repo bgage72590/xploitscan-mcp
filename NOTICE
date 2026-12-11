@@ -1,0 +1,2 @@
+NOTICE
+The MIT license in LICENSE covers the files in this package, the 30 free rules built into it, and the public rule information in it. It does not cover the paid rules, which are not in this package. When you use a paid-plan API key, the package downloads them from xploitscan.com and saves a copy in ~/.xploitscan/. They are proprietary to Cipherline LLC and are not part of the MIT license. The downloaded file also bundles MIT-licensed code, including the XploitScan rule engine and third-party libraries; that code keeps its own licenses.

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "xploitscan": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "xploitscan-mcp@1.9.4"
+      ]
+    }
+  }
+}

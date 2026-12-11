@@ -1,0 +1,11 @@
+{
+  "name": "xploitscan",
+  "displayName": "XploitScan",
+  "version": "1.0.0",
+  "description": "Security rules for your AI agent, plus a scanner to check what it wrote.",
+  "author": { "name": "XploitScan", "email": "admin@xploitscan.com" },
+  "homepage": "https://xploitscan.com",
+  "repository": "https://github.com/bgage72590/xploitscan-mcp",
+  "license": "MIT",
+  "keywords": ["security", "sast", "ai-generated-code", "mcp", "rules", "code-review"]
+}

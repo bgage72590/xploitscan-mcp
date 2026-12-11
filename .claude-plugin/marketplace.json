@@ -1,0 +1,12 @@
+{
+  "name": "xploitscan",
+  "owner": { "name": "XploitScan", "email": "admin@xploitscan.com" },
+  "description": "XploitScan plugins for Claude Code.",
+  "plugins": [
+    {
+      "name": "xploitscan",
+      "source": "./",
+      "description": "Security rules for your AI agent, plus a scanner to check what it wrote."
+    }
+  ]
+}

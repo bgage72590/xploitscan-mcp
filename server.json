@@ -1,0 +1,29 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bgage72590/xploitscan-mcp",
+  "title": "XploitScan",
+  "description": "Security scanner for AI-generated code. 30 free rules; all 223 with a paid-plan API key.",
+  "version": "1.9.4",
+  "websiteUrl": "https://xploitscan.com",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "xploitscan-mcp",
+      "version": "1.9.4",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "XPLOITSCAN_API_KEY",
+          "description": "Optional. An xpls_ API key from a paid-plan account. Without it, the 30 free rules run; with it, all 223.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string",
+          "placeholder": "xpls_..."
+        }
+      ]
+    }
+  ]
+}
